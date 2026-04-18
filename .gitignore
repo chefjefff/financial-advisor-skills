@@ -1,0 +1,8 @@
+.DS_Store
+*.epub
+*.pdf
+/tmp/
+/book-extracts/
+node_modules/
+.env
+.env.local

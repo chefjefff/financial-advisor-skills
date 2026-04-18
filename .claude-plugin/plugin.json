@@ -1,0 +1,11 @@
+{
+  "name": "financial-advisor-skills",
+  "version": "0.1.0",
+  "description": "Claude Code skills distilled from foundational finance + investing books. Tap the frameworks with a slash command.",
+  "author": {
+    "name": "Jeffrey Zheng"
+  },
+  "plugins": [
+    "${CLAUDE_PLUGIN_ROOT}/plugins/financial-advisor-skills"
+  ]
+}
